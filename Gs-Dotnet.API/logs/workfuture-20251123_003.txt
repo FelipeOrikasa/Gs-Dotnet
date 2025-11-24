@@ -1,0 +1,252 @@
+2025-11-23 22:11:08.194 -03:00 [INF] Executed DbCommand (14ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+2025-11-23 22:11:08.237 -03:00 [INF] Database initialized successfully
+2025-11-23 22:11:08.342 -03:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Users" AS "u")
+2025-11-23 22:11:08.345 -03:00 [INF] Database seeded successfully
+2025-11-23 22:11:08.358 -03:00 [INF] User profile is available. Using 'C:\Users\Felipe\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-23 22:11:08.400 -03:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5193: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Normalmente é permitida apenas uma utilização de cada endereço de soquete (protocolo/endereço de rede/porta).
+ ---> System.Net.Sockets.SocketException (10048): Normalmente é permitida apenas uma utilização de cada endereço de soquete (protocolo/endereço de rede/porta).
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-11-23 22:11:29.948 -03:00 [INF] Executed DbCommand (27ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+2025-11-23 22:11:29.989 -03:00 [INF] Database initialized successfully
+2025-11-23 22:11:30.122 -03:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Users" AS "u")
+2025-11-23 22:11:30.125 -03:00 [INF] Database seeded successfully
+2025-11-23 22:11:30.143 -03:00 [INF] User profile is available. Using 'C:\Users\Felipe\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-23 22:11:30.191 -03:00 [INF] Now listening on: http://localhost:5193
+2025-11-23 22:11:30.193 -03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-23 22:11:30.193 -03:00 [INF] Hosting environment: Development
+2025-11-23 22:11:30.193 -03:00 [INF] Content root path: C:\Users\Felipe\Downloads\Gs-Dotnet\Gs-Dotnet.API
+2025-11-23 22:12:51.607 -03:00 [INF] Executed DbCommand (13ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+2025-11-23 22:12:51.635 -03:00 [INF] Database initialized successfully
+2025-11-23 22:12:51.728 -03:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Users" AS "u")
+2025-11-23 22:12:51.731 -03:00 [INF] Database seeded successfully
+2025-11-23 22:12:51.746 -03:00 [INF] User profile is available. Using 'C:\Users\Felipe\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-23 22:12:51.789 -03:00 [INF] Now listening on: http://localhost:5193
+2025-11-23 22:12:51.792 -03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-23 22:12:51.793 -03:00 [INF] Hosting environment: Development
+2025-11-23 22:12:51.793 -03:00 [INF] Content root path: C:\Users\Felipe\Downloads\Gs-Dotnet\Gs-Dotnet.API
+2025-11-23 22:12:55.321 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/swagger/index.html - null null
+2025-11-23 22:12:55.394 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/swagger/index.html - 200 null text/html;charset=utf-8 74.0925ms
+2025-11-23 22:12:55.729 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/swagger/v1/swagger.json - null null
+2025-11-23 22:12:55.867 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 137.7265ms
+2025-11-23 22:13:28.759 -03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5193/api/v1/Auth/register - application/json 186
+2025-11-23 22:13:28.765 -03:00 [WRN] Failed to determine the https port for redirect.
+2025-11-23 22:13:28.766 -03:00 [INF] CORS policy execution successful.
+2025-11-23 22:13:28.782 -03:00 [INF] Executing endpoint 'GsDotnet.API.Controllers.V1.AuthController.Register (Gs-Dotnet.API)'
+2025-11-23 22:13:28.795 -03:00 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[GsDotnet.API.DTOs.ApiResponse`1[GsDotnet.API.DTOs.UserDto]]] Register(GsDotnet.API.DTOs.CreateUserDto) on controller GsDotnet.API.Controllers.V1.AuthController (Gs-Dotnet.API).
+2025-11-23 22:13:28.864 -03:00 [INF] Executed DbCommand (3ms) [Parameters=[@__createUserDto_Username_0='?' (Size = 5), @__createUserDto_Email_1='?' (Size = 15)], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Users" AS "u"
+    WHERE "u"."Username" = @__createUserDto_Username_0 OR "u"."Email" = @__createUserDto_Email_1)
+2025-11-23 22:13:28.960 -03:00 [INF] Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (Size = 9), @p2='?' (Size = 15), @p3='?' (Size = 14), @p4='?' (Size = 44), @p5='?' (DbType = Int32), @p6='?' (DbType = DateTime), @p7='?' (Size = 5), @p8='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Users" ("CreatedAt", "CurrentPosition", "Email", "FullName", "PasswordHash", "Role", "UpdatedAt", "Username", "YearsOfExperience")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)
+RETURNING "Id";
+2025-11-23 22:13:28.974 -03:00 [INF] New user registered: teste
+2025-11-23 22:13:28.979 -03:00 [INF] Executing CreatedAtActionResult, writing value of type 'GsDotnet.API.DTOs.ApiResponse`1[[GsDotnet.API.DTOs.UserDto, Gs-Dotnet.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-23 22:13:29.006 -03:00 [INF] Executed action GsDotnet.API.Controllers.V1.AuthController.Register (Gs-Dotnet.API) in 206.9116ms
+2025-11-23 22:13:29.007 -03:00 [INF] Executed endpoint 'GsDotnet.API.Controllers.V1.AuthController.Register (Gs-Dotnet.API)'
+2025-11-23 22:13:29.008 -03:00 [INF] HTTP POST /api/v1/Auth/register responded 201 in 244.0200 ms
+2025-11-23 22:13:29.012 -03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5193/api/v1/Auth/register - 201 null application/json; charset=utf-8 252.9607ms
+2025-11-23 22:13:48.366 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/api/v1/Auth/users/4 - null null
+2025-11-23 22:13:48.370 -03:00 [INF] Executing endpoint 'GsDotnet.API.Controllers.V1.AuthController.GetUser (Gs-Dotnet.API)'
+2025-11-23 22:13:48.377 -03:00 [INF] Route matched with {action = "GetUser", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[GsDotnet.API.DTOs.ApiResponse`1[GsDotnet.API.DTOs.UserDto]]] GetUser(Int32) on controller GsDotnet.API.Controllers.V1.AuthController (Gs-Dotnet.API).
+2025-11-23 22:13:48.438 -03:00 [INF] Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "u"."Id", "u"."CreatedAt", "u"."CurrentPosition", "u"."Email", "u"."FullName", "u"."PasswordHash", "u"."Role", "u"."UpdatedAt", "u"."Username", "u"."YearsOfExperience"
+FROM "Users" AS "u"
+WHERE "u"."Id" = @__p_0
+LIMIT 1
+2025-11-23 22:13:48.443 -03:00 [INF] Executing OkObjectResult, writing value of type 'GsDotnet.API.DTOs.ApiResponse`1[[GsDotnet.API.DTOs.UserDto, Gs-Dotnet.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-23 22:13:48.444 -03:00 [INF] Executed action GsDotnet.API.Controllers.V1.AuthController.GetUser (Gs-Dotnet.API) in 65.6195ms
+2025-11-23 22:13:48.445 -03:00 [INF] Executed endpoint 'GsDotnet.API.Controllers.V1.AuthController.GetUser (Gs-Dotnet.API)'
+2025-11-23 22:13:48.446 -03:00 [INF] HTTP GET /api/v1/Auth/users/4 responded 200 in 76.2929 ms
+2025-11-23 22:13:48.447 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/api/v1/Auth/users/4 - 200 null application/json; charset=utf-8 80.486ms
+2025-11-23 22:15:19.953 -03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5193/api/v1/Auth/register - application/json 206
+2025-11-23 22:15:19.955 -03:00 [INF] CORS policy execution successful.
+2025-11-23 22:15:19.957 -03:00 [INF] Executing endpoint 'GsDotnet.API.Controllers.V1.AuthController.Register (Gs-Dotnet.API)'
+2025-11-23 22:15:19.958 -03:00 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[GsDotnet.API.DTOs.ApiResponse`1[GsDotnet.API.DTOs.UserDto]]] Register(GsDotnet.API.DTOs.CreateUserDto) on controller GsDotnet.API.Controllers.V1.AuthController (Gs-Dotnet.API).
+2025-11-23 22:15:19.966 -03:00 [INF] Executed DbCommand (0ms) [Parameters=[@__createUserDto_Username_0='?' (Size = 14), @__createUserDto_Email_1='?' (Size = 23)], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Users" AS "u"
+    WHERE "u"."Username" = @__createUserDto_Username_0 OR "u"."Email" = @__createUserDto_Email_1)
+2025-11-23 22:15:19.969 -03:00 [INF] Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (Size = 9), @p2='?' (Size = 23), @p3='?' (Size = 14), @p4='?' (Size = 44), @p5='?' (DbType = Int32), @p6='?' (DbType = DateTime), @p7='?' (Size = 14), @p8='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Users" ("CreatedAt", "CurrentPosition", "Email", "FullName", "PasswordHash", "Role", "UpdatedAt", "Username", "YearsOfExperience")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)
+RETURNING "Id";
+2025-11-23 22:15:19.981 -03:00 [INF] New user registered: Felipe Orikasa
+2025-11-23 22:15:19.982 -03:00 [INF] Executing CreatedAtActionResult, writing value of type 'GsDotnet.API.DTOs.ApiResponse`1[[GsDotnet.API.DTOs.UserDto, Gs-Dotnet.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-23 22:15:19.983 -03:00 [INF] Executed action GsDotnet.API.Controllers.V1.AuthController.Register (Gs-Dotnet.API) in 23.1256ms
+2025-11-23 22:15:19.984 -03:00 [INF] Executed endpoint 'GsDotnet.API.Controllers.V1.AuthController.Register (Gs-Dotnet.API)'
+2025-11-23 22:15:19.985 -03:00 [INF] HTTP POST /api/v1/Auth/register responded 201 in 30.3207 ms
+2025-11-23 22:15:19.986 -03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5193/api/v1/Auth/register - 201 null application/json; charset=utf-8 32.8354ms
+2025-11-23 22:15:47.796 -03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5193/api/v1/Auth/login - application/json 63
+2025-11-23 22:15:47.798 -03:00 [INF] CORS policy execution successful.
+2025-11-23 22:15:47.799 -03:00 [INF] Executing endpoint 'GsDotnet.API.Controllers.V1.AuthController.Login (Gs-Dotnet.API)'
+2025-11-23 22:15:47.801 -03:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[GsDotnet.API.DTOs.ApiResponse`1[GsDotnet.API.DTOs.LoginResponseDto]]] Login(GsDotnet.API.DTOs.LoginDto) on controller GsDotnet.API.Controllers.V1.AuthController (Gs-Dotnet.API).
+2025-11-23 22:15:47.812 -03:00 [INF] Executed DbCommand (0ms) [Parameters=[@__loginDto_Username_0='?' (Size = 14)], CommandType='"Text"', CommandTimeout='30']
+SELECT "u"."Id", "u"."CreatedAt", "u"."CurrentPosition", "u"."Email", "u"."FullName", "u"."PasswordHash", "u"."Role", "u"."UpdatedAt", "u"."Username", "u"."YearsOfExperience"
+FROM "Users" AS "u"
+WHERE "u"."Username" = @__loginDto_Username_0
+LIMIT 1
+2025-11-23 22:15:47.813 -03:00 [WRN] Login failed for username: Felipe Orikasa
+2025-11-23 22:15:47.814 -03:00 [INF] Executing UnauthorizedObjectResult, writing value of type 'GsDotnet.API.DTOs.ApiResponse`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-11-23 22:15:47.817 -03:00 [INF] Executed action GsDotnet.API.Controllers.V1.AuthController.Login (Gs-Dotnet.API) in 14.7604ms
+2025-11-23 22:15:47.818 -03:00 [INF] Executed endpoint 'GsDotnet.API.Controllers.V1.AuthController.Login (Gs-Dotnet.API)'
+2025-11-23 22:15:47.819 -03:00 [INF] HTTP POST /api/v1/Auth/login responded 401 in 20.8272 ms
+2025-11-23 22:15:47.820 -03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5193/api/v1/Auth/login - 401 null application/json; charset=utf-8 24.149ms
+2025-11-23 22:15:49.157 -03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5193/api/v1/Auth/login - application/json 63
+2025-11-23 22:15:49.159 -03:00 [INF] CORS policy execution successful.
+2025-11-23 22:15:49.160 -03:00 [INF] Executing endpoint 'GsDotnet.API.Controllers.V1.AuthController.Login (Gs-Dotnet.API)'
+2025-11-23 22:15:49.160 -03:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[GsDotnet.API.DTOs.ApiResponse`1[GsDotnet.API.DTOs.LoginResponseDto]]] Login(GsDotnet.API.DTOs.LoginDto) on controller GsDotnet.API.Controllers.V1.AuthController (Gs-Dotnet.API).
+2025-11-23 22:15:49.163 -03:00 [INF] Executed DbCommand (0ms) [Parameters=[@__loginDto_Username_0='?' (Size = 14)], CommandType='"Text"', CommandTimeout='30']
+SELECT "u"."Id", "u"."CreatedAt", "u"."CurrentPosition", "u"."Email", "u"."FullName", "u"."PasswordHash", "u"."Role", "u"."UpdatedAt", "u"."Username", "u"."YearsOfExperience"
+FROM "Users" AS "u"
+WHERE "u"."Username" = @__loginDto_Username_0
+LIMIT 1
+2025-11-23 22:15:49.164 -03:00 [WRN] Login failed for username: Felipe Orikasa
+2025-11-23 22:15:49.165 -03:00 [INF] Executing UnauthorizedObjectResult, writing value of type 'GsDotnet.API.DTOs.ApiResponse`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-11-23 22:15:49.166 -03:00 [INF] Executed action GsDotnet.API.Controllers.V1.AuthController.Login (Gs-Dotnet.API) in 5.1818ms
+2025-11-23 22:15:49.167 -03:00 [INF] Executed endpoint 'GsDotnet.API.Controllers.V1.AuthController.Login (Gs-Dotnet.API)'
+2025-11-23 22:15:49.168 -03:00 [INF] HTTP POST /api/v1/Auth/login responded 401 in 8.6334 ms
+2025-11-23 22:15:49.169 -03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5193/api/v1/Auth/login - 401 null application/json; charset=utf-8 11.1236ms
+2025-11-23 22:15:56.606 -03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5193/api/v1/Auth/login - application/json 63
+2025-11-23 22:15:56.608 -03:00 [INF] CORS policy execution successful.
+2025-11-23 22:15:56.608 -03:00 [INF] Executing endpoint 'GsDotnet.API.Controllers.V1.AuthController.Login (Gs-Dotnet.API)'
+2025-11-23 22:15:56.609 -03:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[GsDotnet.API.DTOs.ApiResponse`1[GsDotnet.API.DTOs.LoginResponseDto]]] Login(GsDotnet.API.DTOs.LoginDto) on controller GsDotnet.API.Controllers.V1.AuthController (Gs-Dotnet.API).
+2025-11-23 22:15:56.613 -03:00 [INF] Executed DbCommand (0ms) [Parameters=[@__loginDto_Username_0='?' (Size = 14)], CommandType='"Text"', CommandTimeout='30']
+SELECT "u"."Id", "u"."CreatedAt", "u"."CurrentPosition", "u"."Email", "u"."FullName", "u"."PasswordHash", "u"."Role", "u"."UpdatedAt", "u"."Username", "u"."YearsOfExperience"
+FROM "Users" AS "u"
+WHERE "u"."Username" = @__loginDto_Username_0
+LIMIT 1
+2025-11-23 22:15:56.633 -03:00 [INF] User Felipe Orikasa logged in successfully
+2025-11-23 22:15:56.635 -03:00 [INF] Executing OkObjectResult, writing value of type 'GsDotnet.API.DTOs.ApiResponse`1[[GsDotnet.API.DTOs.LoginResponseDto, Gs-Dotnet.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-23 22:15:56.639 -03:00 [INF] Executed action GsDotnet.API.Controllers.V1.AuthController.Login (Gs-Dotnet.API) in 27.9015ms
+2025-11-23 22:15:56.640 -03:00 [INF] Executed endpoint 'GsDotnet.API.Controllers.V1.AuthController.Login (Gs-Dotnet.API)'
+2025-11-23 22:15:56.641 -03:00 [INF] HTTP POST /api/v1/Auth/login responded 200 in 33.0424 ms
+2025-11-23 22:15:56.643 -03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5193/api/v1/Auth/login - 200 null application/json; charset=utf-8 36.5025ms
+2025-11-23 22:17:11.313 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/api/v1/Auth/users/2 - null null
+2025-11-23 22:17:11.314 -03:00 [INF] Executing endpoint 'GsDotnet.API.Controllers.V1.AuthController.GetUser (Gs-Dotnet.API)'
+2025-11-23 22:17:11.315 -03:00 [INF] Route matched with {action = "GetUser", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[GsDotnet.API.DTOs.ApiResponse`1[GsDotnet.API.DTOs.UserDto]]] GetUser(Int32) on controller GsDotnet.API.Controllers.V1.AuthController (Gs-Dotnet.API).
+2025-11-23 22:17:11.321 -03:00 [INF] Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "u"."Id", "u"."CreatedAt", "u"."CurrentPosition", "u"."Email", "u"."FullName", "u"."PasswordHash", "u"."Role", "u"."UpdatedAt", "u"."Username", "u"."YearsOfExperience"
+FROM "Users" AS "u"
+WHERE "u"."Id" = @__p_0
+LIMIT 1
+2025-11-23 22:17:11.325 -03:00 [INF] Executing OkObjectResult, writing value of type 'GsDotnet.API.DTOs.ApiResponse`1[[GsDotnet.API.DTOs.UserDto, Gs-Dotnet.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-23 22:17:11.329 -03:00 [INF] Executed action GsDotnet.API.Controllers.V1.AuthController.GetUser (Gs-Dotnet.API) in 13.027ms
+2025-11-23 22:17:11.331 -03:00 [INF] Executed endpoint 'GsDotnet.API.Controllers.V1.AuthController.GetUser (Gs-Dotnet.API)'
+2025-11-23 22:17:11.331 -03:00 [INF] HTTP GET /api/v1/Auth/users/2 responded 200 in 16.8247 ms
+2025-11-23 22:17:11.332 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/api/v1/Auth/users/2 - 200 null application/json; charset=utf-8 19.2805ms
+2025-11-23 22:38:15.110 -03:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+2025-11-23 22:38:15.143 -03:00 [INF] Database initialized successfully
+2025-11-23 22:38:15.248 -03:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Users" AS "u")
+2025-11-23 22:38:15.252 -03:00 [INF] Database seeded successfully
+2025-11-23 22:38:15.265 -03:00 [INF] User profile is available. Using 'C:\Users\Felipe\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-23 22:38:15.303 -03:00 [INF] Now listening on: http://localhost:5193
+2025-11-23 22:38:15.305 -03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-23 22:38:15.306 -03:00 [INF] Hosting environment: Development
+2025-11-23 22:38:15.306 -03:00 [INF] Content root path: C:\Users\Felipe\Downloads\Gs-Dotnet\Gs-Dotnet.API
+2025-11-23 22:38:17.323 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/ - null null
+2025-11-23 22:38:17.350 -03:00 [WRN] Failed to determine the https port for redirect.
+2025-11-23 22:38:17.375 -03:00 [INF] HTTP GET / responded 404 in 25.8788 ms
+2025-11-23 22:38:17.380 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/ - 404 0 null 58.5416ms
+2025-11-23 22:38:17.385 -03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5193/, Response status code: 404
+2025-11-23 22:38:18.431 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/ - null null
+2025-11-23 22:38:18.433 -03:00 [INF] HTTP GET / responded 404 in 0.7290 ms
+2025-11-23 22:38:18.435 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/ - 404 0 null 4.2399ms
+2025-11-23 22:38:18.436 -03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5193/, Response status code: 404
+2025-11-23 22:38:20.791 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/swagger - null null
+2025-11-23 22:38:20.797 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/swagger - 301 0 null 6.3069ms
+2025-11-23 22:38:20.800 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/swagger/index.html - null null
+2025-11-23 22:38:20.853 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/swagger/index.html - 200 null text/html;charset=utf-8 53.224ms
+2025-11-23 22:38:20.985 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/swagger/v1/swagger.json - null null
+2025-11-23 22:38:21.113 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 128.7169ms
+2025-11-23 22:38:38.201 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/health - null null
+2025-11-23 22:38:38.206 -03:00 [INF] Executing endpoint 'Health checks'
+2025-11-23 22:38:38.246 -03:00 [INF] Executed endpoint 'Health checks'
+2025-11-23 22:38:38.247 -03:00 [INF] HTTP GET /health responded 200 in 43.3969 ms
+2025-11-23 22:38:38.249 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/health - 200 null application/json 47.1528ms
+2025-11-23 22:38:52.883 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/health/ready - null null
+2025-11-23 22:38:52.885 -03:00 [INF] Executing endpoint 'Health checks'
+2025-11-23 22:38:52.925 -03:00 [INF] Executed endpoint 'Health checks'
+2025-11-23 22:38:52.926 -03:00 [INF] HTTP GET /health/ready responded 200 in 40.6475 ms
+2025-11-23 22:38:52.927 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/health/ready - 200 null application/json 43.7202ms
+2025-11-23 22:38:56.423 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/health/ready - null null
+2025-11-23 22:38:56.425 -03:00 [INF] Executing endpoint 'Health checks'
+2025-11-23 22:38:56.426 -03:00 [INF] Executed endpoint 'Health checks'
+2025-11-23 22:38:56.427 -03:00 [INF] HTTP GET /health/ready responded 200 in 2.6292 ms
+2025-11-23 22:38:56.428 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/health/ready - 200 null application/json 4.9907ms
+2025-11-23 22:39:43.076 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/swagger/v1/swagger.json - null null
+2025-11-23 22:39:43.099 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 22.3605ms
+2025-11-23 23:32:10.767 -03:00 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+2025-11-23 23:32:10.797 -03:00 [INF] Database initialized successfully
+2025-11-23 23:32:10.902 -03:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Users" AS "u")
+2025-11-23 23:32:10.906 -03:00 [INF] Database seeded successfully
+2025-11-23 23:32:10.920 -03:00 [INF] User profile is available. Using 'C:\Users\Felipe\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-23 23:32:10.967 -03:00 [INF] Now listening on: http://localhost:5193
+2025-11-23 23:32:10.969 -03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-23 23:32:10.970 -03:00 [INF] Hosting environment: Development
+2025-11-23 23:32:10.970 -03:00 [INF] Content root path: C:\Users\Felipe\Downloads\Gs-Dotnet\Gs-Dotnet.APi
+2025-11-23 23:32:15.388 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/swagger/index.html - null null
+2025-11-23 23:32:15.465 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/swagger/index.html - 200 null text/html;charset=utf-8 78.3379ms
+2025-11-23 23:32:15.643 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/swagger/v1/swagger.json - null null
+2025-11-23 23:32:15.782 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 139.0083ms
+2025-11-23 23:32:25.672 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/swagger/v2/swagger.json - null null
+2025-11-23 23:32:25.678 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/swagger/v2/swagger.json - 200 null application/json;charset=utf-8 6.4033ms
+2025-11-23 23:32:27.084 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/swagger/v1/swagger.json - null null
+2025-11-23 23:32:27.104 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 20.7798ms
+2025-11-23 23:32:27.953 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/swagger/v2/swagger.json - null null
+2025-11-23 23:32:27.958 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/swagger/v2/swagger.json - 200 null application/json;charset=utf-8 4.6844ms
+2025-11-23 23:32:33.369 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/api/v2/Health - null null
+2025-11-23 23:32:33.375 -03:00 [WRN] Failed to determine the https port for redirect.
+2025-11-23 23:32:33.401 -03:00 [INF] Executing endpoint 'GsDotnet.API.Controllers.V2.HealthController.GetHealth (Gs-Dotnet.API)'
+2025-11-23 23:32:33.413 -03:00 [INF] Route matched with {action = "GetHealth", controller = "Health"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[GsDotnet.API.DTOs.ApiResponse`1[System.Object]] GetHealth() on controller GsDotnet.API.Controllers.V2.HealthController (Gs-Dotnet.API).
+2025-11-23 23:32:33.421 -03:00 [INF] Executing OkObjectResult, writing value of type 'GsDotnet.API.DTOs.ApiResponse`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-11-23 23:32:33.449 -03:00 [INF] Executed action GsDotnet.API.Controllers.V2.HealthController.GetHealth (Gs-Dotnet.API) in 32.6281ms
+2025-11-23 23:32:33.450 -03:00 [INF] Executed endpoint 'GsDotnet.API.Controllers.V2.HealthController.GetHealth (Gs-Dotnet.API)'
+2025-11-23 23:32:33.452 -03:00 [INF] HTTP GET /api/v2/Health responded 200 in 77.1951 ms
+2025-11-23 23:32:33.453 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/api/v2/Health - 200 null application/json; charset=utf-8 83.6683ms

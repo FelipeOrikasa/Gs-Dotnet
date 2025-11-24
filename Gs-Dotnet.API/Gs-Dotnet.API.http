@@ -1,0 +1,6 @@
+@WorkFuturePlatform.API_HostAddress = http://localhost:5193
+
+GET {{WorkFuturePlatform.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

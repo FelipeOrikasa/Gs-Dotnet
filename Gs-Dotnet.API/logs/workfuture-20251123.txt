@@ -1,0 +1,244 @@
+2025-11-23 16:54:12.582 -03:00 [ERR] An error occurred while migrating or seeding the database
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: SNI_PN11, error: 52 - Unable to locate a Local Database Runtime installation. Verify that SQL Server Express is properly installed and that the Local Database Runtime feature is enabled.)
+ ---> System.ComponentModel.Win32Exception (2): O sistema não pode encontrar o arquivo especificado.
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.Connect(ServerInfo serverInfo, SqlInternalConnectionTds connHandler, Boolean ignoreSniOpenTimeout, Int64 timerExpire, SqlConnectionString connectionOptions, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean ignoreSniOpenTimeout, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerConnection.OpenDbConnection(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternal(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.Open(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.<>c__DisplayClass18_0.<Exists>b__0(DateTime giveUp)
+   at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.<>c__DisplayClass12_0`2.<Execute>b__0(DbContext _, TState s)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.Execute[TState,TResult](IExecutionStrategy strategy, TState state, Func`2 operation, Func`2 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.Exists(Boolean retryOnNotExists)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.Exists()
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabaseCreator.EnsureCreated()
+   at Microsoft.EntityFrameworkCore.Infrastructure.DatabaseFacade.EnsureCreated()
+   at Program.<Main>$(String[] args) in C:\Users\Felipe\Downloads\Gs-Dotnet\Gs-Dotnet.API\Program.cs:line 173
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:2,State:0,Class:20
+2025-11-23 16:54:12.678 -03:00 [INF] User profile is available. Using 'C:\Users\Felipe\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-23 16:54:12.768 -03:00 [INF] Now listening on: http://localhost:5193
+2025-11-23 16:54:12.770 -03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-23 16:54:12.771 -03:00 [INF] Hosting environment: Development
+2025-11-23 16:54:12.771 -03:00 [INF] Content root path: C:\Users\Felipe\Downloads\Gs-Dotnet\Gs-Dotnet.API
+2025-11-23 16:54:25.414 -03:00 [INF] Application is shutting down...
+2025-11-23 17:00:28.049 -03:00 [WRN] Database connection failed. Attempting to create database...
+2025-11-23 17:00:28.106 -03:00 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+PRAGMA journal_mode = 'wal';
+2025-11-23 17:00:28.182 -03:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "CareerPaths" (
+    "Id" INTEGER NOT NULL CONSTRAINT "PK_CareerPaths" PRIMARY KEY AUTOINCREMENT,
+    "Title" TEXT NOT NULL,
+    "Description" TEXT NULL,
+    "Type" INTEGER NOT NULL,
+    "EstimatedYears" INTEGER NULL,
+    "AverageSalary" decimal(18,2) NULL,
+    "JobGrowth" INTEGER NULL,
+    "FutureCareer" INTEGER NOT NULL,
+    "CreatedAt" TEXT NOT NULL,
+    "UpdatedAt" TEXT NULL
+);
+2025-11-23 17:00:28.186 -03:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "Skills" (
+    "Id" INTEGER NOT NULL CONSTRAINT "PK_Skills" PRIMARY KEY AUTOINCREMENT,
+    "Name" TEXT NOT NULL,
+    "Description" TEXT NULL,
+    "Category" INTEGER NOT NULL,
+    "Level" INTEGER NOT NULL,
+    "InDemand" INTEGER NOT NULL,
+    "FutureProof" INTEGER NOT NULL,
+    "CreatedAt" TEXT NOT NULL,
+    "UpdatedAt" TEXT NULL
+);
+2025-11-23 17:00:28.188 -03:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "Users" (
+    "Id" INTEGER NOT NULL CONSTRAINT "PK_Users" PRIMARY KEY AUTOINCREMENT,
+    "Username" TEXT NOT NULL,
+    "Email" TEXT NOT NULL,
+    "PasswordHash" TEXT NOT NULL,
+    "FullName" TEXT NULL,
+    "CurrentPosition" TEXT NULL,
+    "YearsOfExperience" INTEGER NULL,
+    "CreatedAt" TEXT NOT NULL,
+    "UpdatedAt" TEXT NULL,
+    "Role" INTEGER NOT NULL
+);
+2025-11-23 17:00:28.189 -03:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "Trainings" (
+    "Id" INTEGER NOT NULL CONSTRAINT "PK_Trainings" PRIMARY KEY AUTOINCREMENT,
+    "Title" TEXT NOT NULL,
+    "Description" TEXT NULL,
+    "Type" INTEGER NOT NULL,
+    "Format" INTEGER NOT NULL,
+    "Provider" TEXT NULL,
+    "Price" decimal(18,2) NULL,
+    "IsFree" INTEGER NOT NULL,
+    "DurationHours" INTEGER NULL,
+    "SkillId" INTEGER NULL,
+    "CareerPathId" INTEGER NULL,
+    "CreatedAt" TEXT NOT NULL,
+    "UpdatedAt" TEXT NULL,
+    CONSTRAINT "FK_Trainings_CareerPaths_CareerPathId" FOREIGN KEY ("CareerPathId") REFERENCES "CareerPaths" ("Id") ON DELETE SET NULL,
+    CONSTRAINT "FK_Trainings_Skills_SkillId" FOREIGN KEY ("SkillId") REFERENCES "Skills" ("Id") ON DELETE SET NULL
+);
+2025-11-23 17:00:28.191 -03:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "CareerPredictions" (
+    "Id" INTEGER NOT NULL CONSTRAINT "PK_CareerPredictions" PRIMARY KEY AUTOINCREMENT,
+    "UserId" INTEGER NOT NULL,
+    "CareerPathId" INTEGER NULL,
+    "Type" INTEGER NOT NULL,
+    "CompatibilityScore" decimal(5,2) NOT NULL,
+    "Analysis" TEXT NULL,
+    "Recommendations" TEXT NULL,
+    "SkillsToDevelop" TEXT NULL,
+    "PredictedAt" TEXT NOT NULL,
+    CONSTRAINT "FK_CareerPredictions_CareerPaths_CareerPathId" FOREIGN KEY ("CareerPathId") REFERENCES "CareerPaths" ("Id") ON DELETE SET NULL,
+    CONSTRAINT "FK_CareerPredictions_Users_UserId" FOREIGN KEY ("UserId") REFERENCES "Users" ("Id") ON DELETE CASCADE
+);
+2025-11-23 17:00:28.194 -03:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "WellbeingRecords" (
+    "Id" INTEGER NOT NULL CONSTRAINT "PK_WellbeingRecords" PRIMARY KEY AUTOINCREMENT,
+    "UserId" INTEGER NOT NULL,
+    "StressLevel" INTEGER NOT NULL,
+    "WorkLifeBalance" INTEGER NOT NULL,
+    "JobSatisfaction" INTEGER NOT NULL,
+    "MentalHealthScore" INTEGER NOT NULL,
+    "WorkHours" INTEGER NULL,
+    "IsRemote" INTEGER NOT NULL,
+    "RecordedAt" TEXT NOT NULL,
+    CONSTRAINT "FK_WellbeingRecords_Users_UserId" FOREIGN KEY ("UserId") REFERENCES "Users" ("Id") ON DELETE CASCADE
+);
+2025-11-23 17:00:28.195 -03:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_CareerPredictions_CareerPathId" ON "CareerPredictions" ("CareerPathId");
+2025-11-23 17:00:28.197 -03:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_CareerPredictions_UserId" ON "CareerPredictions" ("UserId");
+2025-11-23 17:00:28.198 -03:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_Skills_Name" ON "Skills" ("Name");
+2025-11-23 17:00:28.200 -03:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_Trainings_CareerPathId" ON "Trainings" ("CareerPathId");
+2025-11-23 17:00:28.201 -03:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_Trainings_SkillId" ON "Trainings" ("SkillId");
+2025-11-23 17:00:28.203 -03:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX "IX_Users_Email" ON "Users" ("Email");
+2025-11-23 17:00:28.204 -03:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX "IX_Users_Username" ON "Users" ("Username");
+2025-11-23 17:00:28.205 -03:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_WellbeingRecords_UserId" ON "WellbeingRecords" ("UserId");
+2025-11-23 17:00:28.212 -03:00 [INF] Database initialized successfully
+2025-11-23 17:00:28.309 -03:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Users" AS "u")
+2025-11-23 17:00:28.415 -03:00 [INF] Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?', @p2='?' (Size = 20), @p3='?' (Size = 13), @p4='?' (Size = 44), @p5='?' (DbType = Int32), @p6='?' (DbType = DateTime), @p7='?' (Size = 5), @p8='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Users" ("CreatedAt", "CurrentPosition", "Email", "FullName", "PasswordHash", "Role", "UpdatedAt", "Username", "YearsOfExperience")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)
+RETURNING "Id";
+2025-11-23 17:00:28.428 -03:00 [INF] Database seeded successfully
+2025-11-23 17:00:28.441 -03:00 [INF] User profile is available. Using 'C:\Users\Felipe\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-23 17:00:28.477 -03:00 [INF] Now listening on: http://localhost:5193
+2025-11-23 17:00:28.479 -03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-23 17:00:28.480 -03:00 [INF] Hosting environment: Development
+2025-11-23 17:00:28.480 -03:00 [INF] Content root path: C:\Users\Felipe\Downloads\Gs-Dotnet\Gs-Dotnet.API
+2025-11-23 17:00:54.408 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/ - null null
+2025-11-23 17:00:54.436 -03:00 [WRN] Failed to determine the https port for redirect.
+2025-11-23 17:00:54.459 -03:00 [INF] HTTP GET / responded 404 in 23.7613 ms
+2025-11-23 17:00:54.461 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/ - 404 0 null 55.1189ms
+2025-11-23 17:00:54.464 -03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5193/, Response status code: 404
+2025-11-23 17:00:58.395 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/ - null null
+2025-11-23 17:00:58.399 -03:00 [INF] HTTP GET / responded 404 in 0.8847 ms
+2025-11-23 17:00:58.400 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/ - 404 0 null 4.7351ms
+2025-11-23 17:00:58.402 -03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5193/, Response status code: 404
+2025-11-23 17:01:01.710 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/index - null null
+2025-11-23 17:01:01.714 -03:00 [INF] HTTP GET /index responded 404 in 1.3984 ms
+2025-11-23 17:01:01.715 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/index - 404 0 null 5.4931ms
+2025-11-23 17:01:01.717 -03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5193/index, Response status code: 404
+2025-11-23 17:01:13.551 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/swagger - null null
+2025-11-23 17:01:13.555 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/swagger - 301 0 null 4.336ms
+2025-11-23 17:01:13.557 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/swagger/index.html - null null
+2025-11-23 17:01:13.612 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/swagger/index.html - 200 null text/html;charset=utf-8 55.3537ms
+2025-11-23 17:01:13.630 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/swagger/swagger-ui.css - null null
+2025-11-23 17:01:13.630 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/swagger/swagger-ui-bundle.js - null null
+2025-11-23 17:01:13.631 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/swagger/swagger-ui-standalone-preset.js - null null
+2025-11-23 17:01:13.646 -03:00 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-11-23 17:01:13.646 -03:00 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-11-23 17:01:13.648 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/swagger/swagger-ui.css - 200 152034 text/css 18.0486ms
+2025-11-23 17:01:13.649 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 17.9505ms
+2025-11-23 17:01:13.650 -03:00 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-11-23 17:01:13.652 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 22.091ms
+2025-11-23 17:01:13.994 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/swagger/v1/swagger.json - null null
+2025-11-23 17:01:14.011 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/swagger/favicon-32x32.png - null null
+2025-11-23 17:01:14.013 -03:00 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2025-11-23 17:01:14.014 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/swagger/favicon-32x32.png - 200 628 image/png 3.2301ms
+2025-11-23 17:01:14.120 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 126.2505ms
+2025-11-23 19:22:51.008 -03:00 [INF] Application is shutting down...
+2025-11-23 19:23:19.111 -03:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+2025-11-23 19:23:19.146 -03:00 [INF] Database initialized successfully
+2025-11-23 19:23:19.280 -03:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Users" AS "u")
+2025-11-23 19:23:19.285 -03:00 [INF] Database seeded successfully
+2025-11-23 19:23:19.301 -03:00 [INF] User profile is available. Using 'C:\Users\Felipe\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-23 19:23:19.343 -03:00 [INF] Now listening on: http://localhost:5193
+2025-11-23 19:23:19.346 -03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-23 19:23:19.347 -03:00 [INF] Hosting environment: Development
+2025-11-23 19:23:19.348 -03:00 [INF] Content root path: C:\Users\Felipe\Downloads\Gs-Dotnet\Gs-Dotnet.API
+2025-11-23 19:23:26.433 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/swagger/index.html - null null
+2025-11-23 19:23:26.503 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/swagger/index.html - 200 null text/html;charset=utf-8 70.8178ms
+2025-11-23 19:23:26.927 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/swagger/v1/swagger.json - null null
+2025-11-23 19:23:27.098 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 170.9075ms
+2025-11-23 19:37:32.763 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/swagger/index.html - null null
+2025-11-23 19:37:32.766 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/swagger/index.html - 200 null text/html;charset=utf-8 2.3778ms
+2025-11-23 19:37:32.895 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/swagger/v1/swagger.json - null null
+2025-11-23 19:37:32.926 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 30.7305ms
+2025-11-23 19:37:58.648 -03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5193/api/v1/Auth/login - application/json 51
+2025-11-23 19:37:58.655 -03:00 [WRN] Failed to determine the https port for redirect.
+2025-11-23 19:37:58.657 -03:00 [INF] CORS policy execution successful.
+2025-11-23 19:37:58.679 -03:00 [INF] Executing endpoint 'GsDotnet.API.Controllers.V1.AuthController.Login (Gs-Dotnet.API)'
+2025-11-23 19:37:58.694 -03:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[GsDotnet.API.DTOs.ApiResponse`1[GsDotnet.API.DTOs.LoginResponseDto]]] Login(GsDotnet.API.DTOs.LoginDto) on controller GsDotnet.API.Controllers.V1.AuthController (Gs-Dotnet.API).
+2025-11-23 19:37:58.789 -03:00 [INF] Executed DbCommand (4ms) [Parameters=[@__loginDto_Username_0='?' (Size = 5)], CommandType='"Text"', CommandTimeout='30']
+SELECT "u"."Id", "u"."CreatedAt", "u"."CurrentPosition", "u"."Email", "u"."FullName", "u"."PasswordHash", "u"."Role", "u"."UpdatedAt", "u"."Username", "u"."YearsOfExperience"
+FROM "Users" AS "u"
+WHERE "u"."Username" = @__loginDto_Username_0
+LIMIT 1
+2025-11-23 19:37:58.847 -03:00 [INF] User admin logged in successfully
+2025-11-23 19:37:58.851 -03:00 [INF] Executing OkObjectResult, writing value of type 'GsDotnet.API.DTOs.ApiResponse`1[[GsDotnet.API.DTOs.LoginResponseDto, Gs-Dotnet.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-23 19:37:58.870 -03:00 [INF] Executed action GsDotnet.API.Controllers.V1.AuthController.Login (Gs-Dotnet.API) in 173.1257ms
+2025-11-23 19:37:58.871 -03:00 [INF] Executed endpoint 'GsDotnet.API.Controllers.V1.AuthController.Login (Gs-Dotnet.API)'
+2025-11-23 19:37:58.873 -03:00 [INF] HTTP POST /api/v1/Auth/login responded 200 in 220.4065 ms
+2025-11-23 19:37:58.876 -03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5193/api/v1/Auth/login - 200 null application/json; charset=utf-8 228.7763ms
+2025-11-23 19:48:27.256 -03:00 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+2025-11-23 19:48:27.285 -03:00 [INF] Database initialized successfully
+2025-11-23 19:48:27.383 -03:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Users" AS "u")
+2025-11-23 19:48:27.385 -03:00 [INF] Database seeded successfully
+2025-11-23 19:48:27.397 -03:00 [INF] User profile is available. Using 'C:\Users\Felipe\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-23 19:48:27.432 -03:00 [INF] Now listening on: http://localhost:5193
+2025-11-23 19:48:27.434 -03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-23 19:48:27.434 -03:00 [INF] Hosting environment: Development
+2025-11-23 19:48:27.434 -03:00 [INF] Content root path: C:\Users\Felipe\Downloads\Gs-Dotnet\Gs-Dotnet.API
+2025-11-23 19:48:44.826 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/swagger/index.html - null null
+2025-11-23 19:48:44.899 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/swagger/index.html - 200 null text/html;charset=utf-8 73.7971ms
+2025-11-23 19:48:45.027 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5193/swagger/v1/swagger.json - null null
+2025-11-23 19:48:45.157 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5193/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 130.3218ms
